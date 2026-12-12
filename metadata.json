@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Health — Hospital Appointment Booking",
+  "description": "Production-ready hospital appointment booking portal consuming external weather and specialist directory APIs with externalized configuration, timing instrumentation, and automated tests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
